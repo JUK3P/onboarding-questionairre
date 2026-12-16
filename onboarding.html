@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Onboarding | Everglade Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="onboarding-navbar">
+    <a href="index.html" class="onboarding-logo">
+       <img
+    src="Images/everglade-logo.png"
+    alt="Everglade Web Studio"
+>
+    </a>
+</header>
+
+    <main class="onboarding-container">
+
+        <section class="onboarding-header">
+            <p class="section-label">CLIENT ONBOARDING</p>
+            <h1>Let's Build Something <span>Great.</span></h1>
+            <p>
+                Welcome to Everglade Web Studio! Tell us a little more
+                about your business and the website you envision.
+            </p>
+        </section>
+
+        <form
+            class="inquiry-form"
+            id="onboarding-form"
+            action="https://formspree.io/f/xrpkprkz"
+            method="POST"
+        >
+<input
+    type="hidden"
+    name="_next"
+    value="https://juk3p.github.io/evergladewebstudio.io/thank-you.html"
+>
+            <input type="hidden" name="_subject"
+                value="New Everglade Client Onboarding Questionnaire">
+
+            <div class="form-group">
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" name="name"
+                    placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="client-email">Email Address</label>
+                <input type="email" id="client-email" name="email"
+                    placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="business-name">Business Name</label>
+                <input type="text" id="business-name" name="business"
+                    placeholder="Your business name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="business-description">What does your business do?</label>
+                <textarea id="business-description" name="business_description"
+                    rows="4" placeholder="Tell us about your business..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="audience">Who is your target audience?</label>
+                <textarea id="audience" name="target_audience"
+                    rows="3" placeholder="Who are your ideal customers?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="website-goal">What is the main goal of your website?</label>
+                <select id="website-goal" name="website_goal" required>
+                    <option value="">Select a goal</option>
+                    <option>Attract new customers</option>
+                    <option>Sell products online</option>
+                    <option>Showcase my work</option>
+                    <option>Share information about my business</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="colors">Do you have preferred colors?</label>
+                <input type="text" id="colors" name="preferred_colors"
+                    placeholder="Example: black, white, and emerald green">
+            </div>
+
+            <div class="form-group">
+                <label for="style">How would you describe your preferred design style?</label>
+                <select id="style" name="design_style">
+                    <option value="">Select a style</option>
+                    <option>Modern and minimal</option>
+                    <option>Professional and corporate</option>
+                    <option>Bold and vibrant</option>
+                    <option>Elegant and luxurious</option>
+                    <option>Creative and unique</option>
+                    <option>Not sure yet</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pages">What pages should your website include?</label>
+                <textarea id="pages" name="website_pages"
+                    rows="3" placeholder="Example: Home, About, Services, Contact..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="features">Are there any special features you need?</label>
+                <textarea id="features" name="website_features"
+                    rows="3" placeholder="Example: booking system, online store, contact form..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="assets">Do you already have a logo, photos, or written content?</label>
+                <select id="assets" name="existing_assets">
+                    <option value="">Select an option</option>
+                    <option>Yes, I have everything</option>
+                    <option>I have some materials</option>
+                    <option>No, I need help with these</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="examples">Are there any websites you like?</label>
+                <textarea id="examples" name="example_websites"
+                    rows="3" placeholder="Paste website links or describe what you like about them..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="additional-notes">Anything else we should know?</label>
+                <textarea id="additional-notes" name="additional_notes"
+                    rows="4" placeholder="Share any other ideas, details, or requests..."></textarea>
+            </div>
+
+            <button type="submit" class="button primary-button">
+                Submit Questionnaire →
+            </button>
+
+            <p class="form-disclaimer">
+                Thank you for choosing Everglade Web Studio!
+            </p>
+
+        </form>
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
