@@ -62,7 +62,7 @@ body::before {
     min-height: 0;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 16px;
     padding: 28px max(20px, calc((100vw - 1250px) / 2 + 45px));
     border-bottom: 1px solid var(--border);
@@ -71,6 +71,7 @@ body::before {
 
 .onboarding-navbar::after {
     content: "CLIENT ONBOARDING";
+    margin-left: auto;
     color: var(--gray);
     font-size: 10px;
     font-weight: 600;
@@ -99,6 +100,31 @@ body::before {
     height: auto;
     max-height: none;
     object-fit: contain;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--green-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 9px 14px;
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    background: rgba(16, 185, 129, 0.06);
+    transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+    border-color: var(--border-strong);
+    background: rgba(16, 185, 129, 0.14);
+    color: var(--white);
+    outline: none;
 }
 
 /* LAYOUT */
@@ -377,7 +403,15 @@ body::before {
 
 @media (max-width: 700px) {
     .onboarding-navbar {
+        flex-wrap: wrap;
+        gap: 10px 12px;
         padding: 20px;
+    }
+
+    .back-link {
+        font-size: 9.5px;
+        letter-spacing: 0.7px;
+        padding: 8px 11px;
     }
 
     .onboarding-navbar::after {
