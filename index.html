@@ -1,10 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Client Onboarding | Everglade Web Studio</title>
+    <meta name="description" content="Client onboarding questionnaire for Everglade Web Studio.">
+
+    <link rel="icon" href="https://juk3p.github.io/evergladewebstudio.io/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="https://juk3p.github.io/evergladewebstudio.io/favicon.png">
+    <link rel="apple-touch-icon" href="https://juk3p.github.io/evergladewebstudio.io/apple-touch-icon.png">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,30 +40,55 @@
             action="https://formspree.io/f/xrpkprkz"
             method="POST"
         >
-<input
-    type="hidden"
-    name="_next"
-    value="https://juk3p.github.io/evergladewebstudio.io/thank-you.html"
->
-            <input type="hidden" name="_subject"
+            <input
+                type="hidden"
+                name="_next"
+                value="https://juk3p.github.io/evergladewebstudio.io/thank-you.html?type=onboarding"
+            >
+            <input type="hidden" name="_subject" id="onboarding-subject"
                 value="New Everglade Client Onboarding Questionnaire">
+            <input type="hidden" name="source" id="onboarding-source" value="direct">
+            <input type="hidden" name="source_detail" id="onboarding-source-detail" value="">
+
+            <section class="form-progress" aria-label="Questionnaire progress">
+                <div class="form-progress-top">
+                    <span id="progress-text">0 of 13 questions answered</span>
+                    <button type="button" class="draft-clear-btn" id="clear-draft" hidden>
+                        Start over
+                    </button>
+                </div>
+                <div
+                    class="progress-track"
+                    id="progress-bar"
+                    role="progressbar"
+                    aria-label="Questionnaire progress"
+                    aria-valuemin="0"
+                    aria-valuemax="13"
+                    aria-valuenow="0"
+                >
+                    <span id="progress-fill"></span>
+                </div>
+                <p class="draft-status" id="draft-status" role="status" aria-live="polite">
+                    Answers save on this device as you type.
+                </p>
+            </section>
 
             <div class="form-group">
                 <label for="client-name">Your Name</label>
                 <input type="text" id="client-name" name="name"
-                    placeholder="Your name" required>
+                    placeholder="Your name" autocomplete="name" required>
             </div>
 
             <div class="form-group">
                 <label for="client-email">Email Address</label>
                 <input type="email" id="client-email" name="email"
-                    placeholder="you@example.com" required>
+                    placeholder="you@example.com" autocomplete="email" required>
             </div>
 
             <div class="form-group">
                 <label for="business-name">Business Name</label>
                 <input type="text" id="business-name" name="business"
-                    placeholder="Your business name" required>
+                    placeholder="Your business name" autocomplete="organization" required>
             </div>
 
             <div class="form-group">
@@ -137,6 +167,8 @@
                 <textarea id="additional-notes" name="additional_notes"
                     rows="4" placeholder="Share any other ideas, details, or requests..."></textarea>
             </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
 
             <button type="submit" class="button primary-button">
                 Submit Questionnaire →
